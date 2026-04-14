@@ -625,6 +625,8 @@ The future of Windows security will likely see continued innovation in both atta
 
 By understanding the techniques described in this guide and implementing the recommended defensive measures, security professionals can better protect their Windows environments against privilege escalation attacks and maintain the confidentiality, integrity, and availability of their systems and data.
 
+**PRACTICE: https://tryhackme.com/room/bypassinguac**
+
 ---
 
 ## Disclaimer
