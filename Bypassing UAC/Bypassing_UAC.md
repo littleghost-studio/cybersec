@@ -1,5 +1,7 @@
 Bypassing UAC by Littleghost
 
+Not all techniques work in 2026. 
+
 Translated by GPT to English
 
 # Guide to Windows User Account Control Bypassing Techniques and Defensive Strategies
